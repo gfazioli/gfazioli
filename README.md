@@ -169,6 +169,8 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 > - [Text Shortcuts](https://www.raycast.com/koinzhang/text-shortcuts) - _Use Text Shortcuts to handle text from the selection or clipboard_
 > - [Window Layouts](https://www.raycast.com/teemu_suvinen/window-layouts) - _Tile open windows into predefined or custom layouts, Save & Restore, Auto Layout, Pick Layout_
 >
+> _New to Raycast? [Get it here](https://raycast.com/?via=undolog) (affiliate link)._
+>
 > </details>
 >
 > <details>
