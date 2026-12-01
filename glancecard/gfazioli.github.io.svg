@@ -323,17 +323,17 @@
   <text x="490" y="1090" class="title disp" style="fill: #FFD166">Code</text>
   <text x="838" y="1090" class="caption" text-anchor="end">161 files</text>
   <clipPath id="langbar"><rect x="466" y="1107" width="372" height="10" rx="5"/></clipPath>
-  <g clip-path="url(#langbar)"><rect x="466" y="1107" width="372" height="10" fill="rgba(255,255,255,0.08)"/><rect x="466.00" y="1107" width="241.53" height="10" fill="#3178c6"/><rect x="708.53" y="1107" width="69.58" height="10" fill="#663399"/><rect x="779.11" y="1107" width="57.89" height="10" fill="#f1e05a"/></g>
+  <g clip-path="url(#langbar)"><rect x="466" y="1107" width="372" height="10" fill="rgba(255,255,255,0.08)"/><rect x="466.00" y="1107" width="241.54" height="10" fill="#3178c6"/><rect x="708.54" y="1107" width="69.47" height="10" fill="#663399"/><rect x="779.02" y="1107" width="57.98" height="10" fill="#f1e05a"/></g>
   
     <circle cx="471" cy="1143" r="4.5" fill="#3178c6"/>
     <text x="483" y="1147" class="row">TypeScript</text>
     <text x="640" y="1147" class="pct" text-anchor="end">65.2%</text>
     <circle cx="669" cy="1143" r="4.5" fill="#663399"/>
     <text x="681" y="1147" class="row">CSS</text>
-    <text x="838" y="1147" class="pct" text-anchor="end">19.0%</text>
+    <text x="838" y="1147" class="pct" text-anchor="end">18.9%</text>
     <circle cx="471" cy="1165" r="4.5" fill="#f1e05a"/>
     <text x="483" y="1169" class="row">JavaScript</text>
-    <text x="640" y="1169" class="pct" text-anchor="end">15.8%</text>
+    <text x="640" y="1169" class="pct" text-anchor="end">15.9%</text>
   <line x1="466" y1="1187" x2="838" y2="1187" stroke="rgba(255,255,255,0.08)"/>
   <text x="466" y="1211" class="section">Essentials</text>
   
