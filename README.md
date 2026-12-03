@@ -168,7 +168,7 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 > - [App Updates](https://www.raycast.com/Undolog/app-updates) - _Check for macOS app updates from Sparkle, Homebrew Cask and Mac App Store, with brew doctor advice_
 > - [Dev Cache Cleaner](https://www.raycast.com/Undolog/dev-cache-cleaner) - _Scan and clean developer caches, build artifacts and orphaned dependencies to reclaim disk space, with Quick Clean and a Cache Status menu bar_
 > - [Glancecard](https://www.raycast.com/Undolog/glancecard) - _Any GitHub profile or repository as a glancecard in every look, copy or save the SVG, set up the README cards and their GitHub Action, and ask Raycast AI for stats_
-> - [Lancetta](https://www.raycast.com/Undolog/lancetta) - _Claude Code and Codex quota with Lancetta's charts and clock, its suggestions, the agent sessions waiting on you, daily tokens and Codex processes, and Raycast AI on top; needs the free Lancetta app_
+> - [Lancetta](https://www.raycast.com/Undolog/lancetta) - _With the free Lancetta app: Claude Code and Codex quota, its suggestions and charts, the agent sessions waiting on you, daily tokens and Codex processes_
 > - [GitHub](https://www.raycast.com/raycast/github) - _My GitHub Stats Menu Bar, view followers, stars, PRs, issues and commits at a glance_
 > - [Open Folders](https://www.raycast.com/timothy_boye/open-folders) - _Open your common files and folders quickly!_
 > - [Text Shortcuts](https://www.raycast.com/koinzhang/text-shortcuts) - _Use Text Shortcuts to handle text from the selection or clipboard_
