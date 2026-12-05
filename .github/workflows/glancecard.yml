@@ -86,6 +86,7 @@ jobs:
             gfazioli/mantine-reflection
             gfazioli/mantine-rings-progress
             gfazioli/mantine-scene
+            gfazioli/mantine-scheme-transition
             gfazioli/mantine-select-stepper
             gfazioli/mantine-spinner
             gfazioli/mantine-split-pane
