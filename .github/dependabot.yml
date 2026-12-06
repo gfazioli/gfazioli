@@ -1,5 +1,5 @@
-# Moves the pinned action SHAs in glancecard.yml, glancecard's included,
-# when a new release comes out.
+# Moves the pinned action SHAs in glancecard.yml (actions/checkout), and
+# glancecard from @v1 to @v2 when that comes; @v1 follows every 1.x release.
 version: 2
 updates:
   - package-ecosystem: github-actions
