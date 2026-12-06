@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1875" viewBox="0 0 880 1875" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1901" viewBox="0 0 880 1901" role="img" aria-labelledby="t d">
 <title id="t">gfazioli/floppeek at a glance</title>
 <desc id="d">Quick Look for Amiga disk images on macOS: an .adf opens as a Workbench window listing every drawer, and its icon becomes a labelled floppy.. 28 commits, 28 commits in the last year, 5 stars, 2 releases (latest v0.2.0), 1 contributor.</desc>
 <style>
   text { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; fill: #FFFFFF; }
+  [aria-hidden="true"] { pointer-events: none; }
   .mono, .tagname { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
   .disp { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; }
   .h-name { font-size: 26px; font-weight: 700; fill: #ffffff; }
@@ -12,6 +13,7 @@
   .bio { font-size: 13px; fill: rgba(255,255,255,0.88); }
   .h-meta { font-size: 11.5px; fill: rgba(255,255,255,0.84); }
   .updated { font-size: 11px; fill: rgba(255,255,255,0.78); }
+  .credit { font-size: 11px; fill: rgba(255,255,255,0.9); }
   .desc { font-size: 15px; font-weight: 700; fill: #ffffff; }
   .pill { font-size: 11.5px; font-weight: 600; fill: rgba(255,255,255,0.88); }
   .pill-off { font-size: 11.5px; font-weight: 600; fill: rgba(255,255,255,0.74); }
@@ -46,7 +48,7 @@
   .bar { fill: #000022; }
 </style>
 <defs>
-  <clipPath id="card"><rect width="880" height="1875" rx="4"/></clipPath>
+  <clipPath id="card"><rect width="880" height="1901" rx="4"/></clipPath>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0055AA"/>
     <stop offset="0.5" stop-color="#0055AA"/>
@@ -73,12 +75,12 @@
   </linearGradient>
 </defs>
 <g clip-path="url(#card)">
-<rect width="880" height="1875" fill="url(#bg)"/>
+<rect width="880" height="1901" fill="url(#bg)"/>
 <g aria-hidden="true">
-<g class="px"><rect width="880" height="22" fill="#FFFFFF"/><rect y="22" width="880" height="2" fill="#000022"/><rect y="1845" width="880" height="30" fill="#000022"/></g>
+<g class="px"><rect width="880" height="22" fill="#FFFFFF"/><rect y="22" width="880" height="2" fill="#000022"/><rect y="1871" width="880" height="30" fill="#000022"/></g>
 <g transform="translate(850 -2)"><g stroke="#000022" stroke-width="2" shape-rendering="crispEdges"><rect y="3" width="22" height="18" fill="#FFFFFF"/><rect x="4" y="6" width="9" height="7" fill="#FFFFFF"/><rect x="9" y="11" width="9" height="7" fill="#FFFFFF"/></g></g>
-<rect y="1847" width="880" height="6" fill="url(#copper-0)"/><rect y="1854" width="880" height="6" fill="url(#copper-1)"/><rect y="1861" width="880" height="6" fill="url(#copper-2)"/><rect y="1868" width="880" height="6" fill="url(#copper-3)"/>
-<rect class="px" x="1" y="1" width="878" height="1873" rx="3" fill="none" stroke="#000022" stroke-width="2"/>
+<rect y="1873" width="880" height="6" fill="url(#copper-0)"/><rect y="1880" width="880" height="6" fill="url(#copper-1)"/><rect y="1887" width="880" height="6" fill="url(#copper-2)"/><rect y="1894" width="880" height="6" fill="url(#copper-3)"/>
+<rect class="px" x="1" y="1" width="878" height="1899" rx="3" fill="none" stroke="#000022" stroke-width="2"/>
 </g>
 <text x="10" y="16" class="prompt">glancecard repo gfazioli/floppeek</text>
 </g>
@@ -387,4 +389,5 @@
     <rect x="86" y="1762" width="752" height="4" rx="2" fill="rgba(255,255,255,0.16)"/>
     <rect x="86" y="1762" width="752.0" height="4" rx="2" fill="#FF8800"/>
   <text x="42" y="1801" class="foot">Commits on main, according to GitHub</text>
+  <a href="https://gfazioli.github.io/glancecard/"><text x="854" y="1835" class="credit" text-anchor="end">Created with glancecard by Undolog · gfazioli.github.io/glancecard</text></a>
 </svg>

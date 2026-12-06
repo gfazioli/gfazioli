@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1951" viewBox="0 0 880 1951" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1977" viewBox="0 0 880 1977" role="img" aria-labelledby="t d">
 <title id="t">gfazioli/react-amiga-guru-meditation at a glance</title>
 <desc id="d">Accessible, themeable React Error Boundary styled like the Amiga Guru Meditation. ARIA-compliant, themed via CSS variables, zero runtime dependencies, ~2 KB gzipped, TypeScript-first.. 98 commits, 42 commits in the last year, 11 stars, 5 releases (latest v4.1.1), 2 contributors.</desc>
 <style>
   text { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; fill: #FFFFFF; }
+  [aria-hidden="true"] { pointer-events: none; }
   .mono, .tagname { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
   .disp { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; }
   .h-name { font-size: 26px; font-weight: 700; fill: #ffffff; }
@@ -12,6 +13,7 @@
   .bio { font-size: 13px; fill: rgba(255,255,255,0.88); }
   .h-meta { font-size: 11.5px; fill: rgba(255,255,255,0.84); }
   .updated { font-size: 11px; fill: rgba(255,255,255,0.78); }
+  .credit { font-size: 11px; fill: rgba(255,255,255,0.9); }
   .desc { font-size: 15px; font-weight: 700; fill: #ffffff; }
   .pill { font-size: 11.5px; font-weight: 600; fill: rgba(255,255,255,0.88); }
   .pill-off { font-size: 11.5px; font-weight: 600; fill: rgba(255,255,255,0.74); }
@@ -46,7 +48,7 @@
   .bar { fill: #000022; }
 </style>
 <defs>
-  <clipPath id="card"><rect width="880" height="1951" rx="4"/></clipPath>
+  <clipPath id="card"><rect width="880" height="1977" rx="4"/></clipPath>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#0055AA"/>
     <stop offset="0.5" stop-color="#0055AA"/>
@@ -73,12 +75,12 @@
   </linearGradient>
 </defs>
 <g clip-path="url(#card)">
-<rect width="880" height="1951" fill="url(#bg)"/>
+<rect width="880" height="1977" fill="url(#bg)"/>
 <g aria-hidden="true">
-<g class="px"><rect width="880" height="22" fill="#FFFFFF"/><rect y="22" width="880" height="2" fill="#000022"/><rect y="1921" width="880" height="30" fill="#000022"/></g>
+<g class="px"><rect width="880" height="22" fill="#FFFFFF"/><rect y="22" width="880" height="2" fill="#000022"/><rect y="1947" width="880" height="30" fill="#000022"/></g>
 <g transform="translate(850 -2)"><g stroke="#000022" stroke-width="2" shape-rendering="crispEdges"><rect y="3" width="22" height="18" fill="#FFFFFF"/><rect x="4" y="6" width="9" height="7" fill="#FFFFFF"/><rect x="9" y="11" width="9" height="7" fill="#FFFFFF"/></g></g>
-<rect y="1923" width="880" height="6" fill="url(#copper-0)"/><rect y="1930" width="880" height="6" fill="url(#copper-1)"/><rect y="1937" width="880" height="6" fill="url(#copper-2)"/><rect y="1944" width="880" height="6" fill="url(#copper-3)"/>
-<rect class="px" x="1" y="1" width="878" height="1949" rx="3" fill="none" stroke="#000022" stroke-width="2"/>
+<rect y="1949" width="880" height="6" fill="url(#copper-0)"/><rect y="1956" width="880" height="6" fill="url(#copper-1)"/><rect y="1963" width="880" height="6" fill="url(#copper-2)"/><rect y="1970" width="880" height="6" fill="url(#copper-3)"/>
+<rect class="px" x="1" y="1" width="878" height="1975" rx="3" fill="none" stroke="#000022" stroke-width="2"/>
 </g>
 <text x="10" y="16" class="prompt">glancecard repo gfazioli/react-amiga-guru-meditation</text>
 </g>
@@ -411,4 +413,5 @@
     <rect x="86" y="1838" width="752" height="4" rx="2" fill="rgba(255,255,255,0.16)"/>
     <rect x="86" y="1838" width="80.6" height="4" rx="2" fill="#FF8800"/>
   <text x="42" y="1877" class="foot">Commits on main, according to GitHub</text>
+  <a href="https://gfazioli.github.io/glancecard/"><text x="854" y="1911" class="credit" text-anchor="end">Created with glancecard by Undolog · gfazioli.github.io/glancecard</text></a>
 </svg>
