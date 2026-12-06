@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1963" viewBox="0 0 880 1963" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1989" viewBox="0 0 880 1989" role="img" aria-labelledby="t d">
 <title id="t">gfazioli/octoscope at a glance</title>
 <desc id="d">Terminal dashboard for GitHub — followers, stars, PRs and issues at a glance, auto-refreshed. 710 commits, 710 commits in the last year, 77 stars, 60 releases (latest v0.41.3), 3 contributors.</desc>
 <style>
   text { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; fill: #33FF66; }
+  [aria-hidden="true"] { pointer-events: none; }
   .mono, .tagname { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
   .disp { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; letter-spacing: 0.4px; }
   .h-name { font-size: 26px; font-weight: 700; fill: #8CFFAA; }
@@ -12,6 +13,7 @@
   .bio { font-size: 13px; fill: rgba(51,255,102,0.88); }
   .h-meta { font-size: 11.5px; fill: rgba(51,255,102,0.6); }
   .updated { font-size: 11px; fill: rgba(51,255,102,0.5); }
+  .credit { font-size: 11px; fill: rgba(51,255,102,0.75); }
   .desc { font-size: 15px; font-weight: 700; fill: #8CFFAA; }
   .pill { font-size: 11.5px; font-weight: 600; fill: rgba(51,255,102,0.88); }
   .pill-off { font-size: 11.5px; font-weight: 600; fill: rgba(51,255,102,0.45); }
@@ -42,22 +44,22 @@
   /* Under five seconds, once (WCAG 2.2.2): a card shown as an image cannot be paused. */
   .roll { animation: roll 4.5s linear 1; }
   .cursor { animation: blink 1.06s steps(1) 4; }
-  @keyframes roll { to { transform: translateY(2123px); } }
+  @keyframes roll { to { transform: translateY(2149px); } }
   @keyframes blink { 50% { opacity: 0; } }
   @media (prefers-reduced-motion: reduce) { .roll, .cursor { animation: none; } }
 </style>
 <defs>
-  <clipPath id="card"><rect width="880" height="1963" rx="18"/></clipPath>
+  <clipPath id="card"><rect width="880" height="1989" rx="18"/></clipPath>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
     <stop offset="0" stop-color="#041609"/>
     <stop offset="0.5" stop-color="#020A04"/>
     <stop offset="1" stop-color="#010502"/>
   </linearGradient>
-  <radialGradient id="glow-0" gradientUnits="userSpaceOnUse" cx="440.0" cy="824.5" r="720">
+  <radialGradient id="glow-0" gradientUnits="userSpaceOnUse" cx="440.0" cy="835.4" r="720">
     <stop offset="0" stop-color="#33FF66" stop-opacity="0.08"/>
     <stop offset="1" stop-color="#33FF66" stop-opacity="0"/>
   </radialGradient>
-  <clipPath id="glass"><rect x="9" y="9" width="862" height="1945" rx="14"/></clipPath>
+  <clipPath id="glass"><rect x="9" y="9" width="862" height="1971" rx="14"/></clipPath>
   <linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#36332E"/><stop offset="1" stop-color="#1A1917"/></linearGradient>
   <filter id="bloom" x="-3%" y="-3%" width="106%" height="106%" color-interpolation-filters="sRGB">
     <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" result="near"/>
@@ -135,12 +137,12 @@
   </linearGradient>
 </defs>
 <g clip-path="url(#card)">
-<rect width="880" height="1963" fill="url(#bezel)"/>
-<rect x="7" y="7" width="866" height="1949" rx="16" fill="#050505"/>
-<g clip-path="url(#glass)"><rect x="9" y="9" width="862" height="1945" rx="14" fill="url(#bg)"/>
-<rect width="880" height="1963" rx="18" fill="url(#glow-0)"/></g>
+<rect width="880" height="1989" fill="url(#bezel)"/>
+<rect x="7" y="7" width="866" height="1975" rx="16" fill="#050505"/>
+<g clip-path="url(#glass)"><rect x="9" y="9" width="862" height="1971" rx="14" fill="url(#bg)"/>
+<rect width="880" height="1989" rx="18" fill="url(#glow-0)"/></g>
 </g>
-<rect x="0.5" y="0.5" width="879" height="1962" rx="17.5" fill="none" stroke="rgba(255,255,255,0.1)"/>
+<rect x="0.5" y="0.5" width="879" height="1988" rx="17.5" fill="none" stroke="rgba(255,255,255,0.1)"/>
 <g filter="url(#bloom)"><text x="24" y="36" class="prompt"><tspan style="fill: #8CFFAA">gfazioli@github</tspan>:~$ glancecard repo gfazioli/octoscope</text>
 
   <text x="26" y="78" class="h-name disp" style="fill: #8CFFAA">OCTOSCOPE</text>
@@ -466,13 +468,14 @@
     <rect x="86" y="1856" width="752" height="4" rx="2" fill="rgba(51,255,102,0.16)"/>
     <rect x="86" y="1856" width="5.4" height="4" rx="2" fill="#33FF66"/>
   <text x="42" y="1895" class="foot">Commits on main, according to GitHub</text>
-<text x="24" y="1931" class="prompt"><tspan style="fill: #8CFFAA">gfazioli@github</tspan>:~$ </text></g>
-<g clip-path="url(#glass)" aria-hidden="true"><rect class="cursor" x="169.3" y="1920" width="7.5" height="14" fill="#33FF66" filter="url(#cursor-glow)"/>
-<rect x="9" y="9" width="862" height="1945" rx="14" fill="url(#scan)"/>
+  <a href="https://gfazioli.github.io/glancecard/"><text x="854" y="1929" class="credit" text-anchor="end">Created with glancecard by Undolog · gfazioli.github.io/glancecard</text></a>
+<text x="24" y="1957" class="prompt"><tspan style="fill: #8CFFAA">gfazioli@github</tspan>:~$ </text></g>
+<g clip-path="url(#glass)" aria-hidden="true"><rect class="cursor" x="169.3" y="1946" width="7.5" height="14" fill="#33FF66" filter="url(#cursor-glow)"/>
+<rect x="9" y="9" width="862" height="1971" rx="14" fill="url(#scan)"/>
 <rect class="roll" x="9" y="-160" width="862" height="160" fill="url(#roll)"/>
-<rect x="9" y="9" width="862" height="1945" rx="14" fill="url(#vignette)"/>
-<rect x="9" y="9" width="862" height="1945" rx="14" fill="none" stroke="#000" stroke-opacity="0.65" stroke-width="16" filter="url(#edge)"/>
+<rect x="9" y="9" width="862" height="1971" rx="14" fill="url(#vignette)"/>
+<rect x="9" y="9" width="862" height="1971" rx="14" fill="none" stroke="#000" stroke-opacity="0.65" stroke-width="16" filter="url(#edge)"/>
 <path d="M9 9H871V159Q484.00000000000006 119 9 259Z" fill="url(#glare)"/>
 </g>
-<circle cx="846" cy="1958.5" r="4" fill="#33FF66" opacity="0.25"/><circle cx="846" cy="1958.5" r="1.6" fill="#33FF66"/>
+<circle cx="846" cy="1984.5" r="4" fill="#33FF66" opacity="0.25"/><circle cx="846" cy="1984.5" r="1.6" fill="#33FF66"/>
 </svg>
