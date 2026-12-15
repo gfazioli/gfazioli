@@ -34,6 +34,9 @@ jobs:
       - uses: gfazioli/glancecard@v1
         with:
           profile: gfazioli
+          # The year in review, year-dark.svg and year-light.svg; the README
+          # shows it in December only (.github/workflows/year-card.yml).
+          year: true
           repos: |
             gfazioli/glancecard
           # dark and light for a <picture>; halloween is worn from 1 October
