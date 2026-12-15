@@ -245,3 +245,15 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 
 </div>
 
+<!-- year-card:begin -->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="glancecard/year-dark.svg">
+  <img src="glancecard/year-light.svg" width="880" alt="The year of @gfazioli on GitHub: contributions, commits, pull requests, issues, reviews, releases, active days, the longest streak, month by month, top repositories and languages" />
+</picture><br>
+<sub>Made with <a href="https://github.com/gfazioli/glancecard">glancecard</a> · refreshed daily</sub>
+
+</div>
+<!-- year-card:end -->
+
