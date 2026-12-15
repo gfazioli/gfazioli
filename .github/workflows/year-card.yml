@@ -1,0 +1,63 @@
+# Shows the README's year-in-review card in December only: the block between
+# the year-card markers is commented out from 1 January and uncommented on
+# 1 December. glancecard.yml draws year-dark.svg and year-light.svg all year;
+# this file decides when the profile shows them. The month is read in
+# Europe/Rome, the card's time zone. Run by hand to settle a missed schedule:
+# it sets the block for the current month, and a run that changes nothing
+# commits nothing.
+
+name: year-card
+
+on:
+  schedule:
+    - cron: "0 6 1 12 *"
+    - cron: "0 6 1 1 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: year-card
+  cancel-in-progress: false
+
+jobs:
+  toggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Show the block in December, hide it otherwise
+        id: toggle
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess
+          month = subprocess.check_output(["date", "+%m"], env={**os.environ, "TZ": "Europe/Rome"}, text=True).strip()
+          visible = month == "12"
+          text = open("README.md", encoding="utf-8").read()
+          found = re.search(r"(<!-- year-card:begin -->\n)(.*?)(<!-- year-card:end -->)", text, re.S)
+          if not found:
+              raise SystemExit("README.md has no year-card block")
+          inner = found.group(2)
+          wrapped = re.fullmatch(r"<!--\n(.*)-->\n", inner, re.S)
+          shown = wrapped.group(1) if wrapped else inner
+          if "<!--" in shown or "-->" in shown:
+              raise SystemExit("the year-card block holds a comment of its own")
+          inner_new = shown if visible else "<!--\n" + shown + "-->\n"
+          text_new = text[:found.start(2)] + inner_new + text[found.end(2):]
+          open("README.md", "w", encoding="utf-8").write(text_new)
+          print(f"month {month}: the year card is {'shown' if visible else 'hidden'}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"state={'shown' if visible else 'hidden'}\n")
+          PY
+      - name: Commit the change, if any
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md already says ${{ steps.toggle.outputs.state }}: nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: ${{ steps.toggle.outputs.state == 'shown' && 'show' || 'hide' }} the year card on the profile [skip ci]" -- README.md
+          git pull --rebase origin master
+          git push origin HEAD:master
