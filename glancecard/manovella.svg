@@ -256,7 +256,7 @@
   <g>
     <rect x="446.0" y="451" width="128.7" height="98" rx="14" fill="url(#tile-9)" stroke="#FF8FA34d"/>
     <g transform="translate(460 465) scale(1)" fill="#FF8FA3"><path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/></g>
-    <text x="460.0" y="511" class="value disp">8</text>
+    <text x="460.0" y="511" class="value disp">9</text>
     <text x="460.0" y="529" class="label disp">Open issues</text>
     <text x="460.0" y="542" class="sub">12 closed</text>
   </g>
