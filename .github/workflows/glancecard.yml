@@ -72,10 +72,13 @@ jobs:
             gfazioli/mantine-border-animate
             gfazioli/mantine-clock
             gfazioli/mantine-compare
+            gfazioli/mantine-cover-flow
             gfazioli/mantine-depth-select
+            gfazioli/mantine-dynamic-island
             gfazioli/mantine-extensions-assets
             gfazioli/mantine-extensions-hub
             gfazioli/mantine-flip
+            gfazioli/mantine-glass
             gfazioli/mantine-json-tree
             gfazioli/mantine-led
             gfazioli/mantine-lens-select
