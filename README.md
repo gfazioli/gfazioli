@@ -101,6 +101,7 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 > - [Mantine Marquee](https://gfazioli.github.io/mantine-marquee/) - _A Mantine component that allows you to create a marquee effect with a list of elements_
 > - [Mantine Mask](https://gfazioli.github.io/mantine-mask/) - _A Mantine component that applies a cursor‑follow or static spotlight using CSS masks, revealing content inside the spotlight and softly fading the outside._
 > - [Mantine Onboarding Tour](https://gfazioli.github.io/mantine-onboarding-tour/) - _A Mantine component enables you to create a onboarding-tour effect using overlays, popovers, and onboarding tours, which enhances element visibility and interactivity_
+> - [Mantine Orb](https://gfazioli.github.io/mantine-orb/) - _The face of a voice or AI feature in a Mantine app: a sphere of liquid light that is idle, listens, thinks and speaks, follows the voice and takes its colors from your theme, with a hold-to-talk `Orb.Button` and a `useAudioLevel` hook._
 > - [Mantine Parallax](https://gfazioli.github.io/mantine-parallax/) - _A Mantine component that replicates the Apple TV Card effect and adds parallax effects._
 > - [Mantine Picker](https://gfazioli.github.io/mantine-picker/) - _A Mantine component that allows you to create a picker effect with a list of elements._
 > - [Mantine QRCode](https://gfazioli.github.io/mantine-qr-code/) - _A highly customizable QR Code component for React built with Mantine. Custom dot/corner styles, image overlay, SVG/PNG download hook, and full Styles API._
