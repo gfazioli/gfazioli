@@ -86,6 +86,7 @@ jobs:
             gfazioli/mantine-marquee
             gfazioli/mantine-mask
             gfazioli/mantine-onboarding-tour
+            gfazioli/mantine-orb
             gfazioli/mantine-parallax
             gfazioli/mantine-picker
             gfazioli/mantine-qr-code
