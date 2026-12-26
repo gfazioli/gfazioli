@@ -99,6 +99,7 @@ jobs:
             gfazioli/mantine-split-pane
             gfazioli/mantine-text-animate
             gfazioli/mantine-video
+            gfazioli/mantine-wallet
             gfazioli/mantine-window
             gfazioli/morris-php
             gfazioli/netfox-website
