@@ -74,6 +74,7 @@ jobs:
             gfazioli/mantine-compare
             gfazioli/mantine-cover-flow
             gfazioli/mantine-depth-select
+            gfazioli/mantine-dot-map
             gfazioli/mantine-dynamic-island
             gfazioli/mantine-extensions-assets
             gfazioli/mantine-extensions-hub
