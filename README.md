@@ -178,6 +178,7 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 > - [Glancecard](https://www.raycast.com/Undolog/glancecard) - _Any GitHub profile or repository as a glancecard in every look, copy or save the SVG, set up the README cards and their GitHub Action, and ask Raycast AI for stats_
 > - [Lancetta](https://www.raycast.com/Undolog/lancetta) - _With the free Lancetta app: Claude Code and Codex quota, its suggestions and charts, the agent sessions waiting on you, daily tokens and Codex processes_
 > - [Netfox](https://www.raycast.com/Undolog/netfox) - _With the free Netfox app: who is on your network, what is new, which ports are open and what your Mac exposes, with a menu bar for new devices_
+> - [FinderGit](https://www.raycast.com/Undolog/findergit) - _With the free FinderGit app: which of your Git repositories have something to commit, push or pull, their checks on GitHub, and a count of them in the menu bar_
 > - [Apple Photos](https://www.raycast.com/wesbaker/apple-photos) - _Search your library the way the Photos app does (people, places, scenes, text in pictures), filter by media type, then copy or paste any photo or video_
 > - [GitHub](https://www.raycast.com/raycast/github) - _My GitHub Stats Menu Bar, view followers, stars, PRs, issues and commits at a glance_
 > - [Open Folders](https://www.raycast.com/timothy_boye/open-folders) - _Open your common files and folders quickly!_
