@@ -254,6 +254,7 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 </div>
 
 <!-- year-card:begin -->
+<!--
 <div align="center">
 
 <picture>
@@ -263,5 +264,6 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 <sub>Made with <a href="https://github.com/gfazioli/glancecard">glancecard</a> · refreshed daily</sub>
 
 </div>
+-->
 <!-- year-card:end -->
 
