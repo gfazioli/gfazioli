@@ -101,6 +101,7 @@ jobs:
             gfazioli/mantine-text-animate
             gfazioli/mantine-video
             gfazioli/mantine-wallet
+            gfazioli/mantine-widget-grid
             gfazioli/mantine-window
             gfazioli/morris-php
             gfazioli/netfox-website

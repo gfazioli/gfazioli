@@ -117,6 +117,7 @@ Building developer tools, UI components, and macOS apps — from Assembly on Com
 > - [Mantine Text Animate](https://gfazioli.github.io/mantine-text-animate/) - _A Mantine component that allows you to animate text with various effects_
 > - [Mantine Video](https://gfazioli.github.io/mantine-video/) - _A Mantine-native video player for React with compound API, headless `useVideo` hook, four variants, Picture-in-Picture, fullscreen, captions, live timeline scrubbing, and an `asBackground` mode for hero / section backgrounds._
 > - [Mantine Wallet](https://gfazioli.github.io/mantine-wallet/) - _A stack of cards and passes to pick from in a Mantine app: the chosen one rises, tilts with the pointer and catches the light while the others fall into a pile. Passes with a stub and notches, a panel of details under the card, and a hidden input for forms._
+> - [Mantine Widget Grid](https://gfazioli.github.io/mantine-widget-grid/) - _A dashboard its users arrange as on the home screen of a phone: hold a tile, drag it, pull its corner, take it away or back from a gallery, with undo and a short array to save._
 > - [Mantine Window](https://gfazioli.github.io/mantine-window/) - _A Mantine extension component that renders draggable, resizable floating windows with persistent state, customizable boundaries, collapsible content, and flexible control over position, size, and interaction modes_
 >
 > </details>
